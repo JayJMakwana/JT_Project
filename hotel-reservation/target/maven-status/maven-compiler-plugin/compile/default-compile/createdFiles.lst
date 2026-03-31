@@ -1,0 +1,4 @@
+com\example\hotelreservation\HotelReservationApplication.class
+com\example\hotelreservation\config\SecurityConfig.class
+com\example\hotelreservation\config\WebSecurityConfig.class
+com\example\hotelreservation\controller\HotelController.class
